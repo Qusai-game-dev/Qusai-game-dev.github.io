@@ -25,3 +25,14 @@ for(const card of document.querySelectorAll('.networks a')){
  card.onpointerleave=()=>card.removeAttribute('style')
 }
 }
+{
+const names={en:'Community',ar:'المجتمع',fr:'Communauté',de:'Community',nl:'Community',es:'Comunidad',ja:'コミュニティ',ko:'커뮤니티'}
+const link=document.querySelector('nav a[href="#community"]')
+function localizeLink(){link.textContent=names[document.documentElement.lang]}
+localizeLink()
+document.querySelector('#lang').addEventListener('change',localizeLink)
+const links=document.querySelector('footer .socials').cloneNode(true)
+links.className='quickLinks'
+for(const a of links.children){a.title=a.ariaLabel=a.textContent.trim()}
+document.querySelector('.reveal').append(links)
+}

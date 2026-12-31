@@ -20,3 +20,11 @@
 .socials svg{width:21px;display:block}
 footer{text-align:center}
 @media(max-width:850px){.networks{grid-template-columns:1fr;gap:20px;max-width:460px;margin:auto}.networks a,.networks a:nth-child(2){padding:26px 10px}.networks a:nth-child(2){grid-row:1}.socials{gap:12px}#connect{margin-bottom:32px}}
+nav a[href="#community"]{color:var(--gold);font-weight:650;border-bottom:1px solid #e4b85e88}
+.quickLinks{display:flex;gap:12px;margin-top:18px}
+.quickLinks a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #ecc37370;background:#10203a}
+.quickLinks b{display:none}
+.quickLinks svg{width:22px;display:block}
+.quickLinks a:is(:hover,:focus-visible){transform:translateY(-4px);box-shadow:0 0 18px #ffcf6650}
+@media(max-width:1050px){nav{gap:1.4vw;font-size:13px}}
+@media(max-width:850px){nav{flex-wrap:wrap;justify-content:space-evenly;gap:3px 10px;font-size:clamp(11px,3vw,13px)}html{scroll-padding-top:135px}.hero{padding-bottom:90px}}
